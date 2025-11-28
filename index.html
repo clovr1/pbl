@@ -3,41 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Member - Laboratory of Applied Informatics</title>
+    <title>Anggota - Laboratory of Applied Informatics</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body data-base-path=".">
 
 <!-- Navigation -->
 <header class="navbar">
-    <div class="nav-bg">
-        <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
-            <rect width="1440" height="90" fill="#0A2346" fill-opacity="0.8"/>
-            <path opacity="0.9" d="M0 0H1440C1440 41.4214 1406.42 75 1365 75H75C33.5786 75 0 41.4214 0 0Z" fill="white"/>
-        </svg>
-    </div>
-
-    <div class="nav-content">
-        <div class="logo">
-            <img src="img/logo.png" alt="Laboratory of Applied Informatics">
+    <div class="nav-shell">
+        <!-- SVG curved bottom to create the white inward arc -->
+        <div class="nav-curve" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="navGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#ffffff;stop-opacity:1" />
+                    </linearGradient>
+                </defs>
+                <!-- Bottom curve with rounded corners -->
+                <path d="M 0,0 L 0,40 Q 0,80 60,80 L 1380,80 Q 1440,80 1440,40 L 1440,0 Z" fill="#ffffff"/>
+            </svg>
         </div>
+        <div class="nav-content">
+            <div class="logo">
+                <img src="img/logo.png" alt="Laboratory of Applied Informatics">
+            </div>
 
-        <nav>
-            <ul>
-                <li><a href="index.html" class="active">Mitra</a></li>
-                <li><a href="pages/produk.html">Produk</a></li>
-                <li><a href="pages/berita.html">Berita</a></li>
-                <li><a href="pages/galeri.html">Galeri</a></li>
-                <li><a href="pages/layanan.html">Layanan</a></li>
-            </ul>
-        </nav>
+            <nav>
+                <ul>
+                    <li><a href="#" onclick="return false;">Beranda</a></li>
+                    <li><a href="#" onclick="return false;">Produk</a></li>
+                    <li><a href="#" onclick="return false;">Mitra</a></li>
+                    <li><a href="#" onclick="return false;">Berita</a></li>
+                    <li><a href="#" onclick="return false;">Galeri</a></li>
+                    <li><a href="#" onclick="return false;">Layanan</a></li>
+                </ul>
+            </nav>
+        </div>
     </div>
 </header>
 
 <!-- Hero Section -->
 <div class="hero">
     <img src="img/gedung-sipil.jpg" alt="Gedung Politeknik"/>
-    <h1>MEMBER</h1>
+    <h1>ANGGOTA</h1>
 </div>
 
 <!-- Main Content -->
@@ -46,7 +55,10 @@
     <!-- Member Header Section -->
     <div class="member-section">
         <div class="member-header">
-            <div class="member-avatar"></div>
+            <div class="member-avatar">
+                <img src="img/avatar-default.png" alt="Avatar Kepala Laboratorium">
+                <span class="badge badge-position">Kepala Laboratorium</span>
+            </div>
             <div class="member-info">
                 <h3>Ir. Yan Watequlis Syaifudin, S.T., M.M.T., Ph.D</h3>
                 <p>
@@ -55,8 +67,9 @@
                     As a Service
                 </p>
                 <div class="badge-container">
-                    <span class="badge badge-position">Kepala Laboratorium</span>
-                    <span class="badge badge-profile">Profil</span>
+                    <a href="pages/profil.html" style="text-decoration: none;">
+                        <span class="badge badge-profile">Profil</span>
+                    </a>
                 </div>
             </div>
         </div>
@@ -69,39 +82,51 @@
             <!-- Researcher Card 1 -->
             <div class="research-card">
                 <div class="card-avatar">
-                    <div class="card-avatar-circle"></div>
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Peneliti">
+                    </div>
                 </div>
                 <div class="card-label">Anggota</div>
                 <div class="card-content">
                     <h4>Iana Yoga Saputra, S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Natural Language Processing, Text Mining, Digital Image Processing</p>
-                    <button class="card-button">Profil</button>
+                    <a href="pages/profil.html">
+                        <button class="card-button">Profil</button>
+                    </a>
                 </div>
             </div>
 
             <!-- Researcher Card 2 -->
             <div class="research-card">
                 <div class="card-avatar">
-                    <div class="card-avatar-circle"></div>
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Peneliti">
+                    </div>
                 </div>
                 <div class="card-label">Anggota</div>
                 <div class="card-content">
                     <h4>Pramana Yoga Saputra, S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <button class="card-button">Profil</button>
+                    <a href="pages/profil.html">
+                        <button class="card-button">Profil</button>
+                    </a>
                 </div>
             </div>
 
             <!-- Researcher Card 3 -->
             <div class="research-card">
                 <div class="card-avatar">
-                    <div class="card-avatar-circle"></div>
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Peneliti">
+                    </div>
                 </div>
                 <div class="card-label">Anggota</div>
                 <div class="card-content">
                     <h4>Pramana Yoga Sap S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <button class="card-button">Profil</button>
+                    <a href="pages/profil.html">
+                        <button class="card-button">Profil</button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -114,39 +139,51 @@
             <!-- Assistant Card 1 -->
             <div class="assistant-card">
                 <div class="card-avatar">
-                    <div class="card-avatar-circle"></div>
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Asisten">
+                    </div>
                 </div>
                 <div class="card-label">Asisten</div>
                 <div class="card-content">
                     <h4>Iana Yoga Saputra, S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Natural Language Processing, Text Mining, Digital Image Processing</p>
-                    <button class="card-button">Profil</button>
+                    <a href="pages/profil.html">
+                        <button class="card-button">Profil</button>
+                    </a>
                 </div>
             </div>
 
             <!-- Assistant Card 2 -->
             <div class="assistant-card">
                 <div class="card-avatar">
-                    <div class="card-avatar-circle"></div>
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Asisten">
+                    </div>
                 </div>
                 <div class="card-label">Asisten</div>
                 <div class="card-content">
                     <h4>Pramana Yoga Saputra, S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <button class="card-button">Profil</button>
+                    <a href="pages/profil.html">
+                        <button class="card-button">Profil</button>
+                    </a>
                 </div>
             </div>
 
             <!-- Assistant Card 3 -->
             <div class="assistant-card">
                 <div class="card-avatar">
-                    <div class="card-avatar-circle"></div>
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Asisten">
+                    </div>
                 </div>
                 <div class="card-label">Asisten</div>
                 <div class="card-content">
                     <h4>Pramana Yoga Sap S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <button class="card-button">Profil</button>
+                    <a href="pages/profil.html">
+                        <button class="card-button">Profil</button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -154,40 +191,11 @@
 
 </main>
 
-<!-- Footer -->
-<footer>
-    <div class="footer-content">
-        <div class="footer-section">
-            <h4>LEMBAGA KAMI</h4>
-            <ul>
-                <li><a href="#">Mitra</a></li>
-            </ul>
-        </div>
-
-        <div class="footer-section">
-            <h4>JAM KERJA</h4>
-            <ul>
-                <li>Senin - Jumat : 08.00 - 17.00</li>
-                <li>Istirahat : 12.00 - 13.00</li>
-            </ul>
-        </div>
-
-        <div class="footer-section">
-            <h4>HUBUNGI KAMI</h4>
-            <ul>
-                <li>📧 info@laboratory.id</li>
-                <li>📍 Jalan Agus Salim No. 10</li>
-                <li>Kota Bandung - Jawa Barat</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="footer-bottom">
-        <p>Copyright © 2025 Laboratory of Applied Informatics | All Rights Reserved</p>
-    </div>
-</footer>
+<!-- Footer Placeholder -->
+<div id="footer-placeholder"></div>
 
 <script src="js/navigation.js"></script>
+<script src="js/loader.js"></script>
 
 </body>
 </html>

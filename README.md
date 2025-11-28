@@ -1,6 +1,6 @@
-# Laboratory of Applied Informatics - Halaman Mitra
+# Laboratory of Applied Informatics - Halaman Anggota
 
-Website fokus pada halaman Mitra/Member dengan profil kepala lab, peneliti, dan asisten.
+Proyek website statis yang berfokus pada halaman profil anggota dari Laboratory of Applied Informatics.
 
 ## 📁 Struktur Project
 
@@ -73,4 +73,3 @@ Website sudah responsive untuk:
 - Desktop (1200px+)
 - Tablet (768px - 1199px)
 - Mobile (<768px)
-
