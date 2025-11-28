@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anggota - Laboratory of Applied Informatics</title>
+    <title>Member - Laboratory of Applied Informatics</title>
     <link rel="stylesheet" href="css/styles.css">
+
 </head>
-<body data-base-path=".">
+<body>
 
 <!-- Navigation -->
 <header class="navbar">
@@ -31,12 +32,12 @@
 
             <nav>
                 <ul>
-                    <li><a href="#" onclick="return false;">Beranda</a></li>
-                    <li><a href="#" onclick="return false;">Produk</a></li>
-                    <li><a href="#" onclick="return false;">Mitra</a></li>
-                    <li><a href="#" onclick="return false;">Berita</a></li>
-                    <li><a href="#" onclick="return false;">Galeri</a></li>
-                    <li><a href="#" onclick="return false;">Layanan</a></li>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="pages/produk.html">Produk</a></li>
+                    <li><a href="index.html">Mitra</a></li>
+                    <li><a href="pages/berita.html">Berita</a></li>
+                    <li><a href="pages/galeri.html">Galeri</a></li>
+                    <li><a href="javascript:void(0);" onclick="return false;">Layanan</a></li>
                 </ul>
             </nav>
         </div>
@@ -51,24 +52,23 @@
 
 <!-- Main Content -->
 <main class="container">
-    
-    <!-- Member Header Section -->
+    <!-- Kepala Laboratorium Section -->
     <div class="member-section">
-        <div class="member-header">
-            <div class="member-avatar">
-                <img src="img/avatar-default.png" alt="Avatar Kepala Laboratorium">
-                <span class="badge badge-position">Kepala Laboratorium</span>
-            </div>
-            <div class="member-info">
-                <h3>Ir. Yan Watequlis Syaifudin, S.T., M.M.T., Ph.D</h3>
-                <p>
-                    Computer Engineering, Information Systems, System Analysis, IT Security,
-                    Educational Technology, Software Testing, Computer Networks, Software
-                    As a Service
-                </p>
-                <div class="badge-container">
-                    <a href="pages/profil.html" style="text-decoration: none;">
-                        <span class="badge badge-profile">Profil</span>
+        <h2>KEPALA LABORATORIUM</h2>
+        <div class="research-grid" style="justify-content: center;">
+            <!-- Head Researcher Card -->
+            <div class="research-card">
+                <div class="card-avatar">
+                    <div class="card-avatar-circle">
+                        <img src="img/avatar-default.png" alt="Avatar Kepala Laboratorium">
+                    </div>
+                </div>
+                <div class="card-label">Kepala Lab</div>
+                <div class="card-content">
+                    <h4>Ir. Yan Watequlis Syaifudin, S.T., M.M.T., Ph.D</h4>
+                    <p>Fokus pada inovasi dan penerapan teknologi terapan untuk industri.</p>
+                    <a href="pages/profil-peneliti.html">
+                        <button class="card-button">Profil</button>
                     </a>
                 </div>
             </div>
@@ -90,7 +90,7 @@
                 <div class="card-content">
                     <h4>Iana Yoga Saputra, S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Natural Language Processing, Text Mining, Digital Image Processing</p>
-                    <a href="pages/profil.html">
+                    <a href="pages/profil-peneliti.html">
                         <button class="card-button">Profil</button>
                     </a>
                 </div>
@@ -107,7 +107,7 @@
                 <div class="card-content">
                     <h4>Pramana Yoga Saputra, S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <a href="pages/profil.html">
+                    <a href="pages/profil-peneliti.html">
                         <button class="card-button">Profil</button>
                     </a>
                 </div>
@@ -124,7 +124,7 @@
                 <div class="card-content">
                     <h4>Pramana Yoga Sap S.Kom., M.M.T.</h4>
                     <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <a href="pages/profil.html">
+                    <a href="pages/profil-peneliti.html">
                         <button class="card-button">Profil</button>
                     </a>
                 </div>
@@ -145,42 +145,8 @@
                 </div>
                 <div class="card-label">Asisten</div>
                 <div class="card-content">
-                    <h4>Iana Yoga Saputra, S.Kom., M.M.T.</h4>
-                    <p>Information Extraction, Text Mining, Natural Language Processing, Text Mining, Digital Image Processing</p>
-                    <a href="pages/profil.html">
-                        <button class="card-button">Profil</button>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Assistant Card 2 -->
-            <div class="assistant-card">
-                <div class="card-avatar">
-                    <div class="card-avatar-circle">
-                        <img src="img/avatar-default.png" alt="Avatar Asisten">
-                    </div>
-                </div>
-                <div class="card-label">Asisten</div>
-                <div class="card-content">
-                    <h4>Pramana Yoga Saputra, S.Kom., M.M.T.</h4>
-                    <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
-                    <a href="pages/profil.html">
-                        <button class="card-button">Profil</button>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Assistant Card 3 -->
-            <div class="assistant-card">
-                <div class="card-avatar">
-                    <div class="card-avatar-circle">
-                        <img src="img/avatar-default.png" alt="Avatar Asisten">
-                    </div>
-                </div>
-                <div class="card-label">Asisten</div>
-                <div class="card-content">
-                    <h4>Pramana Yoga Sap S.Kom., M.M.T.</h4>
-                    <p>Information Extraction, Text Mining, Social Media Analytics, Digital Image Processing</p>
+                    <h4>Andini Eka Amalia</h4>
+                    <p>D4 Sistem Informasi Bisnis</p>
                     <a href="pages/profil.html">
                         <button class="card-button">Profil</button>
                     </a>
@@ -191,11 +157,62 @@
 
 </main>
 
-<!-- Footer Placeholder -->
-<div id="footer-placeholder"></div>
+<!-- Footer -->
+<footer>
+    <div class="footer-content">
+        <div class="footer-logo-section">
+            <div class="footer-logo">
+                <img src="img/logo.png" alt="Laboratory of Applied Informatics">
+            </div>
+            <p class="footer-desc">Laboratorium yang berfokus pada pengembangan dan penelitian ilmu informatika</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>MENU</h4>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Produk</a></li>
+                <li><a href="index.html">Mitra</a></li>
+                <li><a href="#">Berita</a></li>
+                <li><a href="#">Galeri</a></li>
+                <li><a href="#">Layanan</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>LAYANAN</h4>
+            <ul>
+                <li><a href="#">Pendaftaran Asisten Lab</a></li>
+                <li><a href="#">Pendaftaran Magang</a></li>
+                <li><a href="#">Peminjaman Fasilitas</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>JAM KERJA</h4>
+            <ul>
+                <li>Senin - Jumat</li>
+                <li>08.00 - 16.00 WIB</li>
+                <li style="margin-top: 10px;">Istirahat</li>
+                <li>12.00 - 13.00 WIB</li>
+            </ul>
+        </div>
+
+        <div class="footer-section footer-contact">
+            <h4>JAM KERJA</h4>
+            <div class="contact-box">
+                <p><i class="fas fa-envelope"></i> olal@polnes.ac.id</p>
+                <p><i class="fas fa-map-marker-alt"></i> Gedung Pascasarjana Lt. 2<br>Politeknik Negeri Malang<br>Malang, Jawa Timur 65141</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>Copyright © 2025 Lab Applied Informatics - Politeknik Negeri Malang. All Rights Reserved</p>
+    </div>
+</footer>
 
 <script src="js/navigation.js"></script>
-<script src="js/loader.js"></script>
 
 </body>
 </html>

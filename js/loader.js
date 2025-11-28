@@ -1,14 +1,16 @@
 document.addEventListener("DOMContentLoaded", function() {
-    // Dapatkan path dasar dari atribut data di body
-    const basePath = document.body.getAttribute('data-base-path') || '.';
+    // Tentukan path footer berdasarkan lokasi halaman saat ini
+    const currentPath = window.location.pathname;
+    const footerPath = currentPath.includes('/pages/') ? '../footer.html' : './footer.html';
 
     // Muat footer
-    fetch(`${basePath}/includes/footer.html`)
+    fetch(footerPath)
         .then(response => response.text())
         .then(data => {
             const placeholder = document.getElementById('footer-placeholder');
             if (placeholder) {
                 placeholder.innerHTML = data;
             }
-        });
+        })
+        .catch(error => console.error('Error loading footer:', error));
 });
